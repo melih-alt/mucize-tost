@@ -19,7 +19,90 @@
   "@type": "Restaurant",
   "name": "MUCİZE TOST",
   "url": "https://melih-alt.github.io/mucize-tost/",
-  "hasMenu": "https://melih-alt.github.io/mucize-tost/#menu",
+  "hasMenu": {
+    "@type": "Menu",
+    "url": "https://melih-alt.github.io/mucize-tost/#menu",
+    "hasMenuSection": [
+      {
+        "@type": "MenuSection",
+        "name": "Tostlar",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Klasik Kaşarlı Tost",
+            "offers": {
+              "@type": "Offer",
+              "price": "190",
+              "priceCurrency": "TRY"
+            },
+            "description": "Taze ekmek, bol kaşar."
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Sucuklu Tost",
+            "offers": {
+              "@type": "Offer",
+              "price": "210",
+              "priceCurrency": "TRY"
+            },
+            "description": "Taze ekmek, kaşar ve sucuk."
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Özel Karışık Tost",
+            "offers": {
+              "@type": "Offer",
+              "price": "230",
+              "priceCurrency": "TRY"
+            },
+            "description": "Bol malzemeli karışık tost."
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "İçecekler",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Ayran",
+            "offers": {
+              "@type": "Offer",
+              "price": "35",
+              "priceCurrency": "TRY"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Kola",
+            "offers": {
+              "@type": "Offer",
+              "price": "45",
+              "priceCurrency": "TRY"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Su",
+            "offers": {
+              "@type": "Offer",
+              "price": "20",
+              "priceCurrency": "TRY"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Sade Soda",
+            "offers": {
+              "@type": "Offer",
+              "price": "30",
+              "priceCurrency": "TRY"
+            }
+          }
+        ]
+      }
+    ]
+  },
   "telephone": "+905536688348",
   "servesCuisine": "Tost",
   "description": "Eskişehir Odunpazarı'nda taze ekmek ve bol malzemeli tost çeşitleriyle paket servis.",
@@ -27,19 +110,46 @@
   "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
       "opens": "23:00",
       "closes": "08:00"
     }
   ],
   "areaServed": [
-    {"@type": "Place", "name": "Emek, Odunpazarı, Eskişehir"},
-    {"@type": "Place", "name": "Gündoğdu, Odunpazarı, Eskişehir"},
-    {"@type": "Place", "name": "Yenidoğan, Odunpazarı, Eskişehir"},
-    {"@type": "Place", "name": "71 Evler, Odunpazarı, Eskişehir"},
-    {"@type": "Place", "name": "Erenköy, Odunpazarı, Eskişehir"},
-    {"@type": "Place", "name": "Gökmeydan, Odunpazarı, Eskişehir"}
-  ]
+    {
+      "@type": "Place",
+      "name": "Emek, Odunpazarı, Eskişehir"
+    },
+    {
+      "@type": "Place",
+      "name": "Gündoğdu, Odunpazarı, Eskişehir"
+    },
+    {
+      "@type": "Place",
+      "name": "Yenidoğan, Odunpazarı, Eskişehir"
+    },
+    {
+      "@type": "Place",
+      "name": "71 Evler, Odunpazarı, Eskişehir"
+    },
+    {
+      "@type": "Place",
+      "name": "Erenköy, Odunpazarı, Eskişehir"
+    },
+    {
+      "@type": "Place",
+      "name": "Gökmeydan, Odunpazarı, Eskişehir"
+    }
+  ],
+  "priceRange": "20-230 TRY"
 }
 </script>
 </head>
@@ -53,11 +163,17 @@
   <section id="menu">
     <h2>Menü</h2>
     <ul class="menu">
-      <li><h3>Klasik Kaşarlı Tost</h3><p>Taze ekmek, bol kaşar.</p></li>
-      <li><h3>Sucuklu Tost</h3><p>Taze ekmek, kaşar ve sucuk.</p></li>
-      <li><h3>Özel Karışık Tost</h3><p>Bol malzemeli karışık tost.</p></li>
+      <li><h3>Klasik Kaşarlı Tost <span class="price">190 ₺</span></h3><p>Taze ekmek, bol kaşar.</p></li>
+      <li><h3>Sucuklu Tost <span class="price">210 ₺</span></h3><p>Taze ekmek, kaşar ve sucuk.</p></li>
+      <li><h3>Özel Karışık Tost <span class="price">230 ₺</span></h3><p>Bol malzemeli karışık tost.</p></li>
     </ul>
-    <p class="note">Güncel fiyatlar için bizi arayın.</p>
+    <h3>İçecekler</h3>
+    <ul class="menu">
+      <li><h3>Ayran <span class="price">35 ₺</span></h3></li>
+      <li><h3>Kola <span class="price">45 ₺</span></h3></li>
+      <li><h3>Su <span class="price">20 ₺</span></h3></li>
+      <li><h3>Sade Soda <span class="price">30 ₺</span></h3></li>
+    </ul>
   </section>
   <section id="bolge">
     <h2>Eve Servis Bölgeleri</h2>
